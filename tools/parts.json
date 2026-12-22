@@ -1,0 +1,389 @@
+[
+ {
+  "ref": "J1",
+  "value": "XT60 battery",
+  "fp": "Connector_AMASS:AMASS_XT60PW-M_1x02_P7.20mm_Horizontal",
+  "mpn": "XT60PW-M",
+  "mfr": "AMASS",
+  "desc": "XT60 male, right angle, PCB",
+  "bom": true
+ },
+ {
+  "ref": "D1",
+  "value": "SMCJ28CA",
+  "fp": "Diode_SMD:D_SMC",
+  "mpn": "SMCJ28CA",
+  "mfr": "Littelfuse",
+  "desc": "TVS 28 V, clamps voltage spikes",
+  "bom": true
+ },
+ {
+  "ref": "R1",
+  "value": "0.5mR 6W",
+  "fp": "Resistor_SMD:R_2512_6332Metric",
+  "mpn": "CSS2H-2512R-L500F",
+  "mfr": "Bourns",
+  "desc": "Current shunt 0.5 mOhm 1% 2512",
+  "bom": true
+ },
+ {
+  "ref": "C1",
+  "value": "470uF 35V",
+  "fp": "Capacitor_SMD:CP_Elec_10x10",
+  "mpn": "EEE-FK1V471AP",
+  "mfr": "Panasonic",
+  "desc": "Bulk electrolytic",
+  "bom": true
+ },
+ {
+  "ref": "C2",
+  "value": "100nF 50V",
+  "fp": "Capacitor_SMD:C_0603_1608Metric",
+  "mpn": "CL10B104KB8NNNC",
+  "mfr": "Samsung",
+  "desc": "X7R ceramic",
+  "bom": true
+ },
+ {
+  "ref": "R3",
+  "value": "100k",
+  "fp": "Resistor_SMD:R_0603_1608Metric",
+  "mpn": "RC0603FR-07100KL",
+  "mfr": "Yageo",
+  "desc": "Resistor 1% 0603",
+  "bom": true
+ },
+ {
+  "ref": "R4",
+  "value": "10k",
+  "fp": "Resistor_SMD:R_0603_1608Metric",
+  "mpn": "RC0603FR-0710KL",
+  "mfr": "Yageo",
+  "desc": "Resistor 1% 0603",
+  "bom": true
+ },
+ {
+  "ref": "C5",
+  "value": "100nF 50V",
+  "fp": "Capacitor_SMD:C_0603_1608Metric",
+  "mpn": "CL10B104KB8NNNC",
+  "mfr": "Samsung",
+  "desc": "X7R ceramic",
+  "bom": true
+ },
+ {
+  "ref": "U1",
+  "value": "INA240A2D",
+  "fp": "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm",
+  "mpn": "INA240A2D",
+  "mfr": "Texas Instruments",
+  "desc": "Current sense amplifier, gain 50",
+  "bom": true
+ },
+ {
+  "ref": "R2",
+  "value": "100",
+  "fp": "Resistor_SMD:R_0603_1608Metric",
+  "mpn": "RC0603FR-07100RL",
+  "mfr": "Yageo",
+  "desc": "Resistor 1% 0603",
+  "bom": true
+ },
+ {
+  "ref": "C3",
+  "value": "100nF 50V",
+  "fp": "Capacitor_SMD:C_0603_1608Metric",
+  "mpn": "CL10B104KB8NNNC",
+  "mfr": "Samsung",
+  "desc": "X7R ceramic",
+  "bom": true
+ },
+ {
+  "ref": "C4",
+  "value": "100nF 50V",
+  "fp": "Capacitor_SMD:C_0603_1608Metric",
+  "mpn": "CL10B104KB8NNNC",
+  "mfr": "Samsung",
+  "desc": "X7R ceramic, close to U1",
+  "bom": true
+ },
+ {
+  "ref": "J2",
+  "value": "ESC 1",
+  "fp": "Connector_Wire:SolderWire-2.5sqmm_1x02_P7.2mm_D2.4mm_OD3.6mm",
+  "mpn": "",
+  "mfr": "",
+  "desc": "Wire pads for motor controller 1",
+  "bom": false
+ },
+ {
+  "ref": "J3",
+  "value": "ESC 2",
+  "fp": "Connector_Wire:SolderWire-2.5sqmm_1x02_P7.2mm_D2.4mm_OD3.6mm",
+  "mpn": "",
+  "mfr": "",
+  "desc": "Wire pads for motor controller 2",
+  "bom": false
+ },
+ {
+  "ref": "J4",
+  "value": "ESC 3",
+  "fp": "Connector_Wire:SolderWire-2.5sqmm_1x02_P7.2mm_D2.4mm_OD3.6mm",
+  "mpn": "",
+  "mfr": "",
+  "desc": "Wire pads for motor controller 3",
+  "bom": false
+ },
+ {
+  "ref": "J5",
+  "value": "ESC 4",
+  "fp": "Connector_Wire:SolderWire-2.5sqmm_1x02_P7.2mm_D2.4mm_OD3.6mm",
+  "mpn": "",
+  "mfr": "",
+  "desc": "Wire pads for motor controller 4",
+  "bom": false
+ },
+ {
+  "ref": "C6",
+  "value": "2.2uF 100V",
+  "fp": "Capacitor_SMD:C_1210_3225Metric",
+  "mpn": "GRM32ER72A225KA35L",
+  "mfr": "Murata",
+  "desc": "X7R 100 V input capacitor",
+  "bom": true
+ },
+ {
+  "ref": "C7",
+  "value": "2.2uF 100V",
+  "fp": "Capacitor_SMD:C_1210_3225Metric",
+  "mpn": "GRM32ER72A225KA35L",
+  "mfr": "Murata",
+  "desc": "X7R 100 V input capacitor",
+  "bom": true
+ },
+ {
+  "ref": "R5",
+  "value": "523k",
+  "fp": "Resistor_SMD:R_0603_1608Metric",
+  "mpn": "RC0603FR-07523KL",
+  "mfr": "Yageo",
+  "desc": "Resistor 1% 0603",
+  "bom": true
+ },
+ {
+  "ref": "R6",
+  "value": "84.5k",
+  "fp": "Resistor_SMD:R_0603_1608Metric",
+  "mpn": "RC0603FR-0784K5L",
+  "mfr": "Yageo",
+  "desc": "Resistor 1% 0603",
+  "bom": true
+ },
+ {
+  "ref": "R7",
+  "value": "162k",
+  "fp": "Resistor_SMD:R_0603_1608Metric",
+  "mpn": "RC0603FR-07162KL",
+  "mfr": "Yageo",
+  "desc": "Resistor 1% 0603",
+  "bom": true
+ },
+ {
+  "ref": "U2",
+  "value": "TPS54360BDDA",
+  "fp": "Package_SO:TI_SO-PowerPAD-8_ThermalVias",
+  "mpn": "TPS54360BDDA",
+  "mfr": "Texas Instruments",
+  "desc": "60 V 3.5 A buck converter",
+  "bom": true
+ },
+ {
+  "ref": "C8",
+  "value": "100nF 50V",
+  "fp": "Capacitor_SMD:C_0603_1608Metric",
+  "mpn": "CL10B104KB8NNNC",
+  "mfr": "Samsung",
+  "desc": "X7R boot capacitor",
+  "bom": true
+ },
+ {
+  "ref": "D2",
+  "value": "B560C",
+  "fp": "Diode_SMD:D_SMC",
+  "mpn": "B560C-13-F",
+  "mfr": "Diodes Inc.",
+  "desc": "Schottky 60 V 5 A",
+  "bom": true
+ },
+ {
+  "ref": "R8",
+  "value": "13k",
+  "fp": "Resistor_SMD:R_0603_1608Metric",
+  "mpn": "RC0603FR-0713KL",
+  "mfr": "Yageo",
+  "desc": "Resistor 1% 0603",
+  "bom": true
+ },
+ {
+  "ref": "C9",
+  "value": "6.8nF",
+  "fp": "Capacitor_SMD:C_0603_1608Metric",
+  "mpn": "CL10B682KB8NNNC",
+  "mfr": "Samsung",
+  "desc": "X7R compensation",
+  "bom": true
+ },
+ {
+  "ref": "C10",
+  "value": "39pF",
+  "fp": "Capacitor_SMD:C_0603_1608Metric",
+  "mpn": "CL10C390JB8NNNC",
+  "mfr": "Samsung",
+  "desc": "C0G compensation",
+  "bom": true
+ },
+ {
+  "ref": "L1",
+  "value": "8.2uH",
+  "fp": "Inductor_SMD:L_Coilcraft_XAL6060-XXX",
+  "mpn": "XAL6060-822MEC",
+  "mfr": "Coilcraft",
+  "desc": "Power inductor Isat 8.4 A",
+  "bom": true
+ },
+ {
+  "ref": "C11",
+  "value": "47uF 10V",
+  "fp": "Capacitor_SMD:C_1210_3225Metric",
+  "mpn": "GRM32ER71A476KE15L",
+  "mfr": "Murata",
+  "desc": "X7R 10 V output capacitor",
+  "bom": true
+ },
+ {
+  "ref": "C12",
+  "value": "47uF 10V",
+  "fp": "Capacitor_SMD:C_1210_3225Metric",
+  "mpn": "GRM32ER71A476KE15L",
+  "mfr": "Murata",
+  "desc": "X7R 10 V output capacitor",
+  "bom": true
+ },
+ {
+  "ref": "R9",
+  "value": "53.6k",
+  "fp": "Resistor_SMD:R_0603_1608Metric",
+  "mpn": "RC0603FR-0753K6L",
+  "mfr": "Yageo",
+  "desc": "Resistor 1% 0603",
+  "bom": true
+ },
+ {
+  "ref": "R10",
+  "value": "10.2k",
+  "fp": "Resistor_SMD:R_0603_1608Metric",
+  "mpn": "RC0603FR-0710K2L",
+  "mfr": "Yageo",
+  "desc": "Resistor 1% 0603",
+  "bom": true
+ },
+ {
+  "ref": "R11",
+  "value": "1k",
+  "fp": "Resistor_SMD:R_0603_1608Metric",
+  "mpn": "RC0603FR-071KL",
+  "mfr": "Yageo",
+  "desc": "Resistor 1% 0603",
+  "bom": true
+ },
+ {
+  "ref": "D3",
+  "value": "GREEN",
+  "fp": "LED_SMD:LED_0603_1608Metric",
+  "mpn": "150060VS75000",
+  "mfr": "Wurth",
+  "desc": "5 V power LED",
+  "bom": true
+ },
+ {
+  "ref": "C13",
+  "value": "1uF 25V",
+  "fp": "Capacitor_SMD:C_0603_1608Metric",
+  "mpn": "CL10B105KA8NNNC",
+  "mfr": "Samsung",
+  "desc": "X7R ceramic",
+  "bom": true
+ },
+ {
+  "ref": "U3",
+  "value": "AP2112K-3.3",
+  "fp": "Package_TO_SOT_SMD:SOT-23-5",
+  "mpn": "AP2112K-3.3TRG1",
+  "mfr": "Diodes Inc.",
+  "desc": "3.3 V 600 mA LDO",
+  "bom": true
+ },
+ {
+  "ref": "C14",
+  "value": "1uF 25V",
+  "fp": "Capacitor_SMD:C_0603_1608Metric",
+  "mpn": "CL10B105KA8NNNC",
+  "mfr": "Samsung",
+  "desc": "X7R ceramic",
+  "bom": true
+ },
+ {
+  "ref": "J6",
+  "value": "FLIGHT CONTROLLER",
+  "fp": "Connector_JST:JST_GH_SM06B-GHS-TB_1x06-1MP_P1.25mm_Horizontal",
+  "mpn": "SM06B-GHS-TB",
+  "mfr": "JST",
+  "desc": "JST-GH 6 pin power module connector",
+  "bom": true
+ },
+ {
+  "ref": "J7",
+  "value": "5V OUT",
+  "fp": "Connector_Wire:SolderWire-1sqmm_1x02_P5.4mm_D1.4mm_OD2.7mm",
+  "mpn": "",
+  "mfr": "",
+  "desc": "Wire pads, 5 V output",
+  "bom": false
+ },
+ {
+  "ref": "H1",
+  "value": "M3",
+  "fp": "MountingHole:MountingHole_3.2mm_M3",
+  "mpn": "",
+  "mfr": "",
+  "desc": "Mounting Hole without connection",
+  "bom": false
+ },
+ {
+  "ref": "H2",
+  "value": "M3",
+  "fp": "MountingHole:MountingHole_3.2mm_M3",
+  "mpn": "",
+  "mfr": "",
+  "desc": "Mounting Hole without connection",
+  "bom": false
+ },
+ {
+  "ref": "H3",
+  "value": "M3",
+  "fp": "MountingHole:MountingHole_3.2mm_M3",
+  "mpn": "",
+  "mfr": "",
+  "desc": "Mounting Hole without connection",
+  "bom": false
+ },
+ {
+  "ref": "H4",
+  "value": "M3",
+  "fp": "MountingHole:MountingHole_3.2mm_M3",
+  "mpn": "",
+  "mfr": "",
+  "desc": "Mounting Hole without connection",
+  "bom": false
+ }
+]
